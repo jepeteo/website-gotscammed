@@ -21,7 +21,7 @@ export default function ContactPage() {
             Contact Us
           </h1>
           <p className="text-xl text-asc-neutral-600 leading-relaxed">
-            Have a question or feedback? We'd love to hear from you.
+            Have a question or feedback? We&apos;d love to hear from you.
           </p>
           <div className="mt-8 p-6 bg-asc-warning/10 border-l-4 border-asc-warning rounded-r-lg text-left">
             <p className="text-asc-neutral-900 font-medium mb-2">

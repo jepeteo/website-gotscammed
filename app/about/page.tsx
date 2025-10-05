@@ -169,7 +169,7 @@ export default function AboutPage() {
             The Future of GotScammed.org
           </h2>
           <p className="text-lg text-asc-neutral-600 leading-relaxed mb-4">
-            We're just getting started. In upcoming phases, we plan to
+            We&apos;re just getting started. In upcoming phases, we plan to
             introduce:
           </p>
           <ul className="text-left max-w-2xl mx-auto space-y-3 text-lg text-asc-neutral-600">

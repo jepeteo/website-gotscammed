@@ -227,7 +227,7 @@ export default function ReportPage() {
             After Reporting
           </h2>
           <p className="text-lg text-asc-neutral-600 mb-4">
-            Once you've filed an official report, consider these next steps:
+            Once you&apos;ve filed an official report, consider these next steps:
           </p>
           <div className="space-y-4">
             <Card variant="bordered">
